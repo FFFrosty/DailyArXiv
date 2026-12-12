@@ -3,8 +3,11 @@ import time
 import pytz
 import shutil
 import datetime
-from typing import List, Dict
-import urllib, urllib.request
+from http.client import IncompleteRead
+from typing import List, Dict, Optional
+from urllib.error import HTTPError, URLError
+import urllib.parse
+import urllib.request
 
 import feedparser
 from easydict import EasyDict
@@ -17,10 +20,10 @@ def request_paper_with_arXiv_api(keyword: str, max_results: int, link: str = "OR
     # keyword = keyword.replace(" ", "+")
     assert link in ["OR", "AND"], "link should be 'OR' or 'AND'"
     keyword = "\"" + keyword + "\""
-    url = "http://export.arxiv.org/api/query?search_query=ti:{0}+{2}+abs:{0}&max_results={1}&sortBy=lastUpdatedDate".format(keyword, max_results, link)
+    url = "https://export.arxiv.org/api/query?search_query=ti:{0}+{2}+abs:{0}&max_results={1}&sortBy=lastUpdatedDate".format(keyword, max_results, link)
     url = urllib.parse.quote(url, safe="%/:=&?~#+!$,;'@()*[]")
-    response = urllib.request.urlopen(url).read().decode('utf-8')
-    feed = feedparser.parse(response)
+    with urllib.request.urlopen(url, timeout=60) as response:
+        feed = feedparser.parse(response.read())
 
     # NOTE default columns: Title, Authors, Abstract, Link, Tags, Comment, Date
     papers = []
@@ -57,14 +60,32 @@ def filter_tags(papers: List[Dict[str, str]], target_fileds: List[str]=["cs", "s
                 break
     return results
 
-def get_daily_papers_by_keyword_with_retries(keyword: str, column_names: List[str], max_result: int, link: str = "OR", retries: int = 6) -> List[Dict[str, str]]:
-    for _ in range(retries):
-        papers = get_daily_papers_by_keyword(keyword, column_names, max_result, link)
-        if len(papers) > 0: return papers
-        else:
-            print("Unexpected empty list, retrying...")
-            time.sleep(60 * 30) # wait for 30 minutes
-    # failed
+def get_daily_papers_by_keyword_with_retries(
+    keyword: str, column_names: List[str], max_result: int, link: str = "OR", retries: int = 6
+) -> Optional[List[Dict[str, str]]]:
+    for attempt in range(1, retries + 1):
+        delay = 30 * 2 ** (attempt - 1)
+        try:
+            papers = get_daily_papers_by_keyword(keyword, column_names, max_result, link)
+            if papers:
+                return papers
+            reason = "Unexpected empty list"
+            delay = 30 * 60
+        except HTTPError as error:
+            if error.code not in (408, 429, 500, 502, 503, 504):
+                print(f"{keyword}: {error}")
+                return None
+            reason = str(error)
+            retry_after = error.headers.get("Retry-After", "") if error.headers else ""
+            if retry_after.isdecimal():
+                delay = max(delay, int(retry_after))
+        except (URLError, TimeoutError, ConnectionError, IncompleteRead) as error:
+            reason = str(error)
+
+        print(f"{keyword} (attempt {attempt}/{retries}): {reason}", flush=True)
+        if attempt < retries:
+            print(f"Retrying in {delay} seconds...", flush=True)
+            time.sleep(delay)
     return None
 
 def get_daily_papers_by_keyword(keyword: str, column_names: List[str], max_result: int, link: str = "OR") -> List[Dict[str, str]]:
