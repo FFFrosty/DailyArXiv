@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 21, 2026
+title: Latest 15 Papers - December 23, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/zezhishao/MTS_Daily_ArXiv) page for a better reading experience and more papers.**
@@ -7,82 +7,83 @@ labels: documentation
 ## Time Series
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Change point analysis of high-dimensional data using random projections](https://arxiv.org/abs/2602.19988v4)** | 2026-12-17 |  |
-| **[Structural latent dimension under declared links: margins, tangent cones and detection limits](https://arxiv.org/abs/2611.19322v5)** | 2026-12-17 | <details><summary>17 pa...</summary><p>17 pages. v5: Proposition 7.1, a linear test that attains the detection floor in a local benchmark with known loadings and links separated from the factor; Remark 7.2 on small links; Corollary 5.4, lower bounds restricted to sets of variables. Conjecture 7.3 is restricted accordingly</p></details> |
-| **[Scale-Invariant Training for Time Series Foundation Models](https://arxiv.org/abs/2610.07324v3)** | 2026-12-17 | ICLR 2027 |
-| **[MirageBench: When Does Lagged Causal Discovery Survive Latent Confounding?](https://arxiv.org/abs/2612.29138v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. Code: https://github.com/yutong-xia/MirageBench</p></details> |
-| **[Iditarod: What Makes a Good Distributed Trace Representation?](https://arxiv.org/abs/2612.29133v1)** | 2026-12-17 |  |
-| **[Parallel Memristive-Friendly Reservoirs for Gradient-Free Long-Sequence Classification](https://arxiv.org/abs/2604.19343v2)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted for publication at ICLR 2027</p></details> |
-| **[Channel-Dependent State Space Model for Multivariate Time Series Forecasting](https://arxiv.org/abs/2609.36453v4)** | 2026-12-17 |  |
-| **[Shifted block bootstrap for Granger causality testing](https://arxiv.org/abs/2612.29000v1)** | 2026-12-17 | <details><summary>Submi...</summary><p>Submitted to Biometrika</p></details> |
-| **[Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting](https://arxiv.org/abs/2612.28937v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted as a conference paper at ICLR 2027</p></details> |
-| **[AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery](https://arxiv.org/abs/2608.00198v2)** | 2026-12-17 | <details><summary>35 pa...</summary><p>35 pages, 8 figures. Published online in Environmental Modelling & Software</p></details> |
-| **[Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?](https://arxiv.org/abs/2612.28912v1)** | 2026-12-17 | <details><summary>13 pa...</summary><p>13 pages, 6 figures, 6 tables. Not pre-registered. Code, frozen protocol, sealed outputs and scores: https://github.com/jaybhaduri/Timesfm-Solar-Storm-Test</p></details> |
-| **[The Evolution of Foundation Models for Power Systems: From Cross-Domain Foundation Models to Grid-Native Intelligence](https://arxiv.org/abs/2612.28845v1)** | 2026-12-17 | <details><summary>32 pa...</summary><p>32 pages, 40 figures, 15 tables</p></details> |
-| **[OneShot: Label-Efficient Detector Weighting for Time Series Anomaly Detection](https://arxiv.org/abs/2610.16219v2)** | 2026-12-17 | ICLR 2027 |
-| **[Explaining Time Series Forecasting with Horizon-Resolved Attribution](https://arxiv.org/abs/2609.12639v3)** | 2026-12-17 | <details><summary>ICLR ...</summary><p>ICLR 2027, NeurIPS Workshop on XAI4Science 2026</p></details> |
-| **[TRACE: Temporal Relevance Attribution for Clinical Explanations](https://arxiv.org/abs/2612.28628v1)** | 2026-12-17 |  |
+| **[CEDAR: Controlled and Event-Driven Demand Forecasting via Residual Decomposition](https://arxiv.org/abs/2608.25871v2)** | 2026-12-21 | <details><summary>12 pa...</summary><p>12 pages, 4 figures, 5 tables. Published in KDD 2026</p></details> |
+| **[Functional Periodic ARMA Processes](https://arxiv.org/abs/2507.18962v3)** | 2026-12-21 | 28 pages |
+| **[Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems](https://arxiv.org/abs/2612.35302v1)** | 2026-12-21 | Preprint |
+| **[Causal in Time, Circular in Space for High-Dimensional Time Series Forecasting](https://arxiv.org/abs/2506.09174v3)** | 2026-12-21 | <details><summary>12 pa...</summary><p>12 pages, 6 figures, 1 table. Substantially revised and retitled. Building on our earlier Fourier Neural Filter (FNF), we develop Time Fluxer (TiF) with a redesigned convolution operator, a new theoretical analysis of boundary conditions, and extensive experiments on high-dimensional time series forecasting</p></details> |
+| **[HiPPO Functional Memory: Write Irregular Histories Once, Query Them Anywhere](https://arxiv.org/abs/2611.28465v2)** | 2026-12-21 | <details><summary>v2: M...</summary><p>v2: Major revision (22 pages, 11 figures). Unified double-precision operator across forecasting (including 963-channel PEMS-SF), ICU mortality, 20 irregular UEA datasets, and continuous extrapolation; refined theory, figures, and efficiency profiles</p></details> |
+| **[Tabular Foundation Models for Time Series Segmentation: A Case Study in Subsurface Stratification](https://arxiv.org/abs/2612.34534v1)** | 2026-12-21 |  |
+| **[Self-Normalization for CUSUM-based Change Detection in Locally Stationary Time Series](https://arxiv.org/abs/2509.07112v4)** | 2026-12-21 | <details><summary>Keywo...</summary><p>Keywords: Change point analysis, gradual changes, local stationarity, self-normalization, CUSUM test</p></details> |
+| **[Retrieving Historical Forecast Errors for Time Series Anomaly Detection](https://arxiv.org/abs/2612.34302v1)** | 2026-12-21 | <details><summary>v 1.0...</summary><p>v 1.0, preliminary draft</p></details> |
+| **[From Which to When: Multiple Instance Learning for Temporal Localization in Time Series](https://arxiv.org/abs/2612.34242v1)** | 2026-12-21 | <details><summary>26 pa...</summary><p>26 pages, 10 figures, accepted to ICLR 2027</p></details> |
+| **[Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables](https://arxiv.org/abs/2612.34208v1)** | 2026-12-21 |  |
+| **[When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification](https://arxiv.org/abs/2612.34192v1)** | 2026-12-21 | KDD 2027 |
+| **[Trigonometric Quantile Regression With Missing Values and Its Impact on Quantile Spectral Analysis](https://arxiv.org/abs/2612.34178v1)** | 2026-12-21 |  |
+| **[Adaptive MOSUM: Testing for Multiscale Change-Points in High-Dimensional Time Series](https://arxiv.org/abs/2612.34117v1)** | 2026-12-21 | <details><summary>93 pa...</summary><p>93 pages, 4 figures, 7 tables</p></details> |
+| **[SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching](https://arxiv.org/abs/2612.16613v2)** | 2026-12-21 |  |
+| **[Watermarking Values, Not Tokens: Distribution-Free Verification for LLM Time-Series Forecasts](https://arxiv.org/abs/2612.34075v1)** | 2026-12-21 | <details><summary>The p...</summary><p>The paper has been accepted by International Conference on Learning Representations (ICLR) 2027</p></details> |
 
 ## Traffic
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Channel-Independent Federated Traffic Prediction](https://arxiv.org/abs/2508.04517v2)** | 2026-12-21 |  |
+| **[Agent-Centric Flow Matching and Future-Replacement Credit Assignment for Realistic Traffic Simulation](https://arxiv.org/abs/2612.28604v2)** | 2026-12-21 |  |
+| **[IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections](https://arxiv.org/abs/2612.33673v1)** | 2026-12-20 | <details><summary>27 pa...</summary><p>27 pages, 5 figures, 16 tables. Dataset (v1.0.0): https://doi.org/10.5281/zenodo.25012857 . Dataset code: https://github.com/urbanAIthi/iz-tsp100/tree/49419f4 . Simulation code: https://github.com/urbanAIthi/morl-tsp/tree/0f4001f</p></details> |
+| **[A Formative Evaluation of Techniques for Transparency and Trust in Computational Agents in Air Traffic Control](https://arxiv.org/abs/2612.33443v1)** | 2026-12-20 | 36 page, IJHCI |
+| **[Developing Traffic Signal Digital Shadows from Roadside LiDAR and SPaT Data: Automated Network Reconstruction and Vehicle Trajectory Replay](https://arxiv.org/abs/2612.32613v1)** | 2026-12-19 | 12 pages, 3 figures |
+| **[RepTC: Representation-Aware Optimization for Efficient Traffic Classification on Edge IoT Devices](https://arxiv.org/abs/2610.04784v2)** | 2026-12-19 | <details><summary>16 pa...</summary><p>16 pages, 10 figures, 12 tables. Accepted in IEEE Transactions on Network and Service Management (2026)</p></details> |
+| **[AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks](https://arxiv.org/abs/2612.32236v1)** | 2026-12-19 |  |
+| **[Spatial Heterogeneity That Matters: An Application-Oriented Benchmark for Mobile Traffic Modeling](https://arxiv.org/abs/2612.31914v1)** | 2026-12-19 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027. 43 pages, 10 figures, 25 tables. Shiyuan Zhang and Can Rong contributed equally. Can Rong is the Project Lead. Hongyang Du is the Corresponding Author</p></details> |
+| **[Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning](https://arxiv.org/abs/2612.31553v1)** | 2026-12-18 | 22 pages |
+| **[Continuous Select-and-Prune Incremental Learning for Encrypted Traffic Classification in Distributed SDN Networks](https://arxiv.org/abs/2612.29678v1)** | 2026-12-17 |  |
+| **[An alternative to origin-destination matrix adjustment: Calibrating mode choice from traffic counts in MATSim](https://arxiv.org/abs/2611.41632v2)** | 2026-12-17 |  |
 | **[Optimization-based lane-changing trajectory planning in mixed traffic with embedded input convex neural networks](https://arxiv.org/abs/2610.38939v2)** | 2026-12-17 |  |
 | **[DeFT: Learning Dynamic Deviations with Template Guidance for Traffic Forecasting](https://arxiv.org/abs/2612.28976v1)** | 2026-12-17 |  |
 | **[Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems](https://arxiv.org/abs/2612.28538v1)** | 2026-12-17 | <details><summary>Autho...</summary><p>Author-accepted manuscript of a paper published in the 2026 IEEE International Conference on Multisensor Fusion and Integration for Intelligent Systems (MFI)</p></details> |
 | **[LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace](https://arxiv.org/abs/2612.27525v1)** | 2026-12-16 | <details><summary>20 pa...</summary><p>20 pages, 4 figures, 4 tables. Code available at https://github.com/michigan-traffic-lab/LOFT-Sim</p></details> |
-| **[Linking IoT Malware Binaries to Their Network Traffic: Leak-Free Contrastive Embeddings for Attribution and Robust Detection](https://arxiv.org/abs/2612.25906v1)** | 2026-12-16 |  |
-| **[Semantic Edge-Cloud Communication for Real-Time Urban Traffic Digital Twins](https://arxiv.org/abs/2610.14187v2)** | 2026-12-16 | <details><summary>6 pag...</summary><p>6 pages, 4 figures, accepted to IEEE Global Communications (Globecom) Conference, 2026</p></details> |
-| **[FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory](https://arxiv.org/abs/2612.25641v1)** | 2026-12-15 |  |
-| **[When Does Surrounding Traffic Help Vehicle Re-Identification?](https://arxiv.org/abs/2612.25573v1)** | 2026-12-15 |  |
-| **[Optimality in stochastic matching I: average cost with bounded regret in heavy traffic](https://arxiv.org/abs/2612.25502v1)** | 2026-12-15 |  |
-| **[Do LLMs Understand Network Traces? A Comparative Study of Reasoning over Raw and Filtered Traffic Data](https://arxiv.org/abs/2611.22575v2)** | 2026-12-15 | <details><summary>This ...</summary><p>This publication has been submitted to NOMS2027</p></details> |
-| **[Generative Aircraft Trajectory Prediction with Flow Matching Conditioned on Air Traffic Control Transcription](https://arxiv.org/abs/2612.19422v2)** | 2026-12-15 | <details><summary>Inclu...</summary><p>Includes appendices. Project page: https://alexzongo.com/publication/atc-trajectory-prediction</p></details> |
-| **[Sim2Signal: Sim-to-Real Benchmarks for Traffic Signal Control](https://arxiv.org/abs/2609.01676v4)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted at AAAI-27. Extended version with technical appendix. 89 pages, 70 tables, 18 figures</p></details> |
-| **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324v1)** | 2026-12-14 |  |
-| **[PARROT: Portable Android Reproducible traffic Observation Tool](https://arxiv.org/abs/2509.09537v2)** | 2026-12-14 |  |
-| **[A Dynamic Fusion Large Language Model for Traffic Flow Prediction](https://arxiv.org/abs/2609.11314v2)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted by WISA 2026. Revised version</p></details> |
 
 ## Graph Neural Networks
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Kolmogorov Arnold networks (KAN) for aerodynamic prediction: a comparison with MLPs and GNNs](https://arxiv.org/abs/2606.27126v2)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted for publication in Aerospace Science and Technology</p></details> |
-| **[MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning](https://arxiv.org/abs/2610.20238v3)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
-| **[Iditarod: What Makes a Good Distributed Trace Representation?](https://arxiv.org/abs/2612.29133v1)** | 2026-12-17 |  |
-| **[Discovering internal states for multi-scale constitutive modelling of granular materials](https://arxiv.org/abs/2612.28812v1)** | 2026-12-17 |  |
-| **[Stop Blaming Aggregation in Deep GNNs Based on Incomplete Evidence](https://arxiv.org/abs/2506.04653v2)** | 2026-12-17 |  |
-| **[TGCell: Temporal Graph Learning for Modeling Cellular Dynamics](https://arxiv.org/abs/2605.28659v2)** | 2026-12-17 |  |
-| **[Incorporating graph neural network into route choice model](https://arxiv.org/abs/2503.02315v4)** | 2026-12-17 |  |
-| **[Optimizing Expected Random-Walk Escape via Link Insertions](https://arxiv.org/abs/2612.26490v2)** | 2026-12-17 | <details><summary>Exten...</summary><p>Extended version of a paper accepted at KDD 2027 (V.1)</p></details> |
-| **[Optimization-Free Graph Embedding via Distributional Kernel for Community Detection](https://arxiv.org/abs/2602.13634v2)** | 2026-12-17 |  |
-| **[Complementary Supervised and Self-Supervised Representations for Out-of-Distribution Graph Learning](https://arxiv.org/abs/2610.07628v3)** | 2026-12-17 |  |
-| **[Courant-Friedrichs-Lewy-aware edge design for graph neural solvers of hyperbolic transport](https://arxiv.org/abs/2610.33769v2)** | 2026-12-16 |  |
-| **[Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay](https://arxiv.org/abs/2612.27006v1)** | 2026-12-16 |  |
-| **[Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967v1)** | 2026-12-16 |  |
-| **[OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks](https://arxiv.org/abs/2612.26405v1)** | 2026-12-16 | <details><summary>This ...</summary><p>This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible</p></details> |
-| **[Representation Matters: Multi-View Code Representations for More Effective AI-Assisted Refactoring Detection](https://arxiv.org/abs/2612.27236v1)** | 2026-12-16 | <details><summary>Accep...</summary><p>Accepted for publication in TEM Journal (2026). 11 pages, 4 figures, 7 tables. Replication package: https://github.com/achraf-marouane/Article_representation_matters</p></details> |
+| **[Beyond Graph Information Bottleneck: Creating Bimodal Edge Score Distributions for GNN Explanation](https://arxiv.org/abs/2611.36137v2)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted to IEEE BigData 2026 (Short Paper). This version updates conference information; the paper content is unchanged</p></details> |
+| **[RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification](https://arxiv.org/abs/2612.34742v1)** | 2026-12-21 | <details><summary>journ...</summary><p>journal submission, 13 pages</p></details> |
+| **[Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730v1)** | 2026-12-21 | <details><summary>12 pa...</summary><p>12 pages, Accepted by KDD 2027</p></details> |
+| **[Cybersecurity in Power Grids: Standards and Research Challenges](https://arxiv.org/abs/2609.16928v2)** | 2026-12-21 |  |
+| **[Graph4BiLO: Graph Neural Network Approximation for Bilevel Mixed-Integer Linear Optimization](https://arxiv.org/abs/2608.30103v2)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted at the 2026 IEEE International Conference on Big Data (BigData). Revised author-accepted manuscript incorporating reviewer feedback, expanded methodology, and additional computational experiments</p></details> |
+| **[CAIRN: Cross-Room 3D Scene Understanding with Topology-Aware Large Multimodal Models](https://arxiv.org/abs/2607.06534v3)** | 2026-12-20 | <details><summary>Proje...</summary><p>Project Page: https://oceansdepp.github.io/cairn_web/</p></details> |
+| **[Deep Graph Coarsening: Learning to Contract Edges](https://arxiv.org/abs/2612.33658v1)** | 2026-12-20 |  |
+| **[Learning to Decompose and Act: Landmark-Based Manager--Worker Policies for Generalized Planning at Scale](https://arxiv.org/abs/2612.33585v1)** | 2026-12-20 | <details><summary>Accep...</summary><p>Accepted at ICLR 2027</p></details> |
+| **[Efficient Evaluation of Biharmonic Distance on Graphs via Probe-Driven Random Walks](https://arxiv.org/abs/2512.05460v4)** | 2026-12-20 | <details><summary>12 pa...</summary><p>12 pages. Accepted at KDD 2027 (Research Track, Volume 1). Updated camera-ready version with revised exposition and expanded experiments</p></details> |
+| **[New Ways to Construct Graph Neural Networks from Variational Models and Control Approaches](https://arxiv.org/abs/2612.33119v1)** | 2026-12-20 |  |
+| **[SAPS: The Sparse Array Programming Suite](https://arxiv.org/abs/2612.32920v1)** | 2026-12-20 |  |
+| **[NeuCall: Cross-Reference Graph Learning for Binary-Only Indirect-Call Target Refinement](https://arxiv.org/abs/2507.18801v3)** | 2026-12-20 | <details><summary>Accep...</summary><p>Accepted by ICSE 2027</p></details> |
+| **[VIOLIN: Variational Perturbation Exploration with Latent Diffusion for Graph Out-of-Distribution Detection](https://arxiv.org/abs/2612.32815v1)** | 2026-12-20 |  |
+| **[High-Dimensional Tensor Discriminant Analysis: Low-Rank Discriminant Structure, Representation Synergy, and Theoretical Guarantees](https://arxiv.org/abs/2512.12122v2)** | 2026-12-20 |  |
+| **[FloorSDF: Floorplan Reconstruction Through Field Prediction and Geometry-Aware Vectorization](https://arxiv.org/abs/2612.32703v1)** | 2026-12-20 | <details><summary>17 pa...</summary><p>17 pages, 7 figures, 2027 AAAI Conference on Artificial Intelligence (main technical track)</p></details> |
 
 ## Contrastive Learning
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)](https://arxiv.org/abs/2612.28483v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted at AAAI-27 (Main Technical Track). 20 pages including appendix (7 figures, 10 tables). Code: https://github.com/swu-graph-lab/DUET</p></details> |
-| **[Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning](https://arxiv.org/abs/2612.28482v1)** | 2026-12-17 |  |
-| **[Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning](https://arxiv.org/abs/2612.28370v1)** | 2026-12-17 |  |
-| **[Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues](https://arxiv.org/abs/2612.25920v1)** | 2026-12-16 |  |
-| **[Shared Representation Learning for Contrastive and Ranking Objectives: Population Targets and Minimax-Optimal Transfer](https://arxiv.org/abs/2612.25860v1)** | 2026-12-16 | <details><summary>36 pa...</summary><p>36 pages, 4 figures, 3 tables</p></details> |
-| **[CoMaR: Defending Specific Emitter Identification Against Label Noise and Targeted Poisoning via Contrastive Learning and Margin Weighting](https://arxiv.org/abs/2605.04721v3)** | 2026-12-16 | <details><summary>13 pa...</summary><p>13 pages, 6 figures, 3 tables, plus supplementary material. Revised presentation of the proposed method, theoretical analysis, and experimental evaluation. Updated figures and references</p></details> |
-| **[LesionRG: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation](https://arxiv.org/abs/2612.25596v1)** | 2026-12-15 |  |
-| **[Follow My Eyes: Backdoor Attacks on Goal-Directed Scanpath Prediction](https://arxiv.org/abs/2604.08766v3)** | 2026-12-15 |  |
-| **[Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization](https://arxiv.org/abs/2612.24416v1)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted to IEEE Transactions on Multimedia (TMM), 2026</p></details> |
-| **[Generalized Graph Structure Learning](https://arxiv.org/abs/2612.20523v2)** | 2026-12-15 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
-| **[STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams](https://arxiv.org/abs/2612.22203v2)** | 2026-12-15 | AAAI 2027 AISI |
-| **[Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](https://arxiv.org/abs/2612.21306v2)** | 2026-12-15 | <details><summary>27 pa...</summary><p>27 pages, 9 figures. Corrected author name spellings; scientific content remains unchanged</p></details> |
-| **[Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting](https://arxiv.org/abs/2612.25262v1)** | 2026-12-14 | <details><summary>30 pa...</summary><p>30 pages, 12 figures, 32 tables. Code: https://github.com/spike-sorting-END2END/spikessl ; data and checkpoints: https://huggingface.co/datasets/Zihan-Zoe/spikessl</p></details> |
-| **[BCG-FM 2: Poly-Window Contrastive Learning for Estimating Biological Age from Ambient Cardiac Health Sensing](https://arxiv.org/abs/2612.23270v1)** | 2026-12-14 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 11 tables. Accepted at the AAAI-27 workshops on Medical World Models (MedWM) and Making Sense: Foundation Models for Multisensory Intelligence (non-archival)</p></details> |
-| **[Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation](https://arxiv.org/abs/2612.10396v2)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted to KDD 2027 (Applied Data Science Track)</p></details> |
+| **[Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems](https://arxiv.org/abs/2612.35302v1)** | 2026-12-21 | Preprint |
+| **[Lip and speech synchronization using supervised contrastive learning and cross-modal attention](https://arxiv.org/abs/2612.34545v1)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted at the 18th IEEE International Conference on Automatic Face and Gesture Recognition (FG 2024). 5 pages, 1 figure, 2 tables</p></details> |
+| **[SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment](https://arxiv.org/abs/2612.34272v1)** | 2026-12-21 | Preprint |
+| **[Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality](https://arxiv.org/abs/2612.33656v1)** | 2026-12-20 | <details><summary>NeurI...</summary><p>NeurIPS 2026 Evaluations and Datasets Track</p></details> |
+| **[Multi-Teacher Reasoning Distillation for LLM Recommendation with Self-Exploration](https://arxiv.org/abs/2611.02457v2)** | 2026-12-20 |  |
+| **[Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models](https://arxiv.org/abs/2612.32939v1)** | 2026-12-20 | Preprint |
+| **[Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering](https://arxiv.org/abs/2612.32852v1)** | 2026-12-20 | <details><summary>Accep...</summary><p>Accepted by ICLR 2027</p></details> |
+| **[POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment](https://arxiv.org/abs/2608.16407v3)** | 2026-12-20 |  |
+| **[Micro-AU CLIP: Fine-Grained Contrastive Learning from Local Independence to Global Dependency for Micro-Expression Action Unit Detection](https://arxiv.org/abs/2603.16302v2)** | 2026-12-19 |  |
+| **[Representation Learning for Security Alert Classification and Bidirectional Retrieval](https://arxiv.org/abs/2612.31849v1)** | 2026-12-19 | <details><summary>18 pa...</summary><p>18 pages, 7 figures, 7 tables. Preprint; not submitted to a conference</p></details> |
+| **[In Sync, In Order: Synchronized Monotone Phases for Ordinal Contrastive Learning](https://arxiv.org/abs/2612.31693v1)** | 2026-12-18 |  |
+| **[EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding](https://arxiv.org/abs/2612.30935v1)** | 2026-12-18 | <details><summary>Code ...</summary><p>Code is available at https://github.com/L-23-git/EMDiT</p></details> |
+| **[A four-branch contrastive learning framework for metabolite identification from tandem mass spectra](https://arxiv.org/abs/2612.30890v1)** | 2026-12-18 |  |
+| **[When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](https://arxiv.org/abs/2612.30771v1)** | 2026-12-18 | <details><summary>Accep...</summary><p>Accepted version of the paper published in the 2026 13th International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA), Kampar, Malaysia, Oct. 20-21, 2026. 6 pages, 2 figures, 5 tables. Code: https://github.com/buatanalan/SLMCSDialogueSumm</p></details> |
+| **[Degree-Corrected Motif Closure for Graph Contrastive Recommendation](https://arxiv.org/abs/2612.30399v1)** | 2026-12-18 | 22 pages, 9 figures |
 
 ## Multimodal Fusion
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions](https://arxiv.org/abs/2612.29940v1)** | 2026-12-18 |  |
 | **[MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults](https://arxiv.org/abs/2604.03050v2)** | 2026-12-17 | <details><summary>30 pa...</summary><p>30 pages, 17 figures, 13 tables. Revised title and author list. Corrected annotations, refined data quality checks, and redefined the emotion tasks. Added experiments on domain adaptation, multimodal fusion, joint learning, and directional transfer</p></details> |
 | **[IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"](https://arxiv.org/abs/2612.28273v1)** | 2026-12-17 |  |
 | **[Interpretable Multimodal Cancer Prototyping with Whole Slide Images and Incompletely Paired Genomics](https://arxiv.org/abs/2511.21937v2)** | 2026-12-17 |  |
@@ -97,14 +98,13 @@ labels: documentation
 | **[A2A-UAV: A Multimodal Air-to-Air Dataset for UAV Detection and Identification](https://arxiv.org/abs/2611.21311v2)** | 2026-12-09 | 27 pages, 9 figures |
 | **[Multimodal Deep Feature Generation for the Categorization of Alzheimer's Disease Using MRI and PET Images](https://arxiv.org/abs/2612.09029v2)** | 2026-12-08 | <details><summary>v2: A...</summary><p>v2: Added ORCID IDs and fixed corresponding author</p></details> |
 | **[Robustness in Foundation Models](https://arxiv.org/abs/2612.12299v1)** | 2026-12-08 | <details><summary>Found...</summary><p>Foundations and Trends in Computer Graphics and Vision</p></details> |
-| **[Parameter-Dynamic Adaptive Fusion and Calibration Network for RGBT Tracking](https://arxiv.org/abs/2608.01807v2)** | 2026-12-08 | <details><summary>9 pag...</summary><p>9 pages,4 figures; Under review</p></details> |
 
 ## Information Fusion
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing](https://arxiv.org/abs/2612.10454v2)** | 2026-12-18 | AAAI 2027 |
 | **[Physics-Guided Spatiotemporal Dynamics and Representation Alignment for Interpretable Airport Delay Prediction in Open Aviation Networks](https://arxiv.org/abs/2612.22395v1)** | 2026-12-14 | <details><summary>30 pa...</summary><p>30 pages, 10 figures. Includes appendices</p></details> |
 | **[Lattice-Aware Evidence Fusion for Robust Event-Based Visible-Infrared Perception](https://arxiv.org/abs/2612.16403v1)** | 2026-12-10 | AAAI 2027 |
-| **[PRISM: Towards Efficient and Powerful Multivariate Time Series Modeling via Frequency-Aware Partial Mixing](https://arxiv.org/abs/2612.10454v1)** | 2026-12-07 | AAAI 2027 |
 | **[Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)** | 2026-12-03 |  |
 | **[A Measure of Cross-Modal Deviation: Quantifying Adherence to Cross-Modal Patterns in the Comparison of Multimodal Datasets](https://arxiv.org/abs/2612.05705v1)** | 2026-12-03 |  |
 | **[Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907v1)** | 2026-12-02 |  |
